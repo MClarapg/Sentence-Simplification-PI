@@ -1,5 +1,8 @@
+llama-cpp-python 
+huggingface_hub 
 datasets 
-openai 
-tqdm
-llama-cpp-python huggingface_hub datasets pandas sentence-transformers scikit-learn python-dotenv
+pandas 
+sentence-transformers 
+scikit-learn 
+python-dotenv
 easse
