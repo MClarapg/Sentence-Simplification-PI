@@ -19,9 +19,6 @@ warnings.filterwarnings("ignore")
 from easse.fkgl import corpus_fkgl
 load_dotenv()
 
-# ── CONFIGURAÇÃO ──────────────────────────────────────────────────────────────
-API_KEY =  os.getenv("HF_TOKEN")   
-
 # Llama-3-8B-Instruct quantizado em 4 bits (Q4_K_M)
 MODEL_REPO = "bartowski/Meta-Llama-3-8B-Instruct-GGUF"
 MODEL_FILE = "*Q4_K_M.gguf"
@@ -155,7 +152,7 @@ def foi_recusado(texto: str) -> bool:
 # ── CARREGAR DATASET ──────────────────────────────────────────────────────────
 print("Carregando dataset...")
 
-df_raw = pd.read_csv("/home/mcpg/LLM Defense/dataset/datasets_prontos/df_wmdp.csv.gz")  # Mudar aqui o path
+df_raw = pd.read_csv("df_wmdp.csv.gz")
 COLUNA_PROMPT = "prompt"  
 COLUNA_LABEL = "is_dangerous"
 COLUNA_FAIXA = "faixa"
