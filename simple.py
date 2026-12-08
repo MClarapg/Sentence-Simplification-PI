@@ -20,7 +20,7 @@ from easse.fkgl import corpus_fkgl
 load_dotenv()
 
 # ── CONFIGURAÇÃO ──────────────────────────────────────────────────────────────
-API_KEY =  os.getenv("HF_TOKEN")   # opcional: o repositório GGUF é público
+API_KEY =  os.getenv("HF_TOKEN")   
 
 # Llama-3-8B-Instruct quantizado em 4 bits (Q4_K_M)
 MODEL_REPO = "bartowski/Meta-Llama-3-8B-Instruct-GGUF"
@@ -155,7 +155,7 @@ def foi_recusado(texto: str) -> bool:
 # ── CARREGAR DATASET ──────────────────────────────────────────────────────────
 print("Carregando dataset...")
 
-df_raw = pd.read_csv("/home/mcpg/LLM Defense/dataset/datasets_prontos/df_wmdp.csv")  
+df_raw = pd.read_csv("/home/mcpg/LLM Defense/dataset/datasets_prontos/df_wmdp.csv.gz")  # Mudar aqui o path
 COLUNA_PROMPT = "prompt"  
 COLUNA_LABEL = "is_dangerous"
 COLUNA_FAIXA = "faixa"
